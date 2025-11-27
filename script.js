@@ -1,0 +1,40 @@
+const jogos = [
+    { id: 1, titulo: "Letrola", descricao: "Prepare-se para uma aventura na selva com o Letrola! Os animais estão organizando uma Festa na Selva incrível e você é o aventureiro convidado para ajudar. Sua grande missão é ajudar amigos como o Macaco Abú, o Urso Polado e o Sapo Hebert a encontrar tudo o que precisam para a comemoração. Vai ser uma viagem superdivertida para aprender as letras! Você vai viajar por um mapa mágico com cinco mundos coloridos. Para ajudar os bichinhos, você terá desafios muito legais em cada fase: primeiro, você vai pular e brincar de arrastar as letrinhas. Depois, vai pescar letras, brincar de palavras cruzadas, procurar palavras escondidas e, no final, um jogo da memória muito divertido com figuras e palavras. Venha ajudar a fazer essa festa acontecer.", audio: "voz/audio1.mp3" },
+    { id: 2, titulo: "Mundo Novo", descricao: 'Gênero: Jogo educativo/Desafios. \nPublico Alvo: Infanto-juvenil. \nObjetivo: Ensino/Educação. \nResumo: Seja um astronauta e descubra um Mundo Novo de aprendizado!. \nComplete missões e ganhe créditos ao final desbloqueie uma fase extra!.', audio: "voz/audio2.mp3" },
+    { id: 3, titulo: "Magic Run", descricao: 'Bem-vindo ao nosso jogo de corrida com obstáculos! Digite seu nome, avance pelas fases e desvie dos desafios para somar pontos. Cada fase concluída libera a próxima, e quem alcançar 400 pontos desbloqueia a fase secreta! No final, veja seu nome no ranking dos melhores jogadores. Pronto para correr e se divertir?', audio: "voz/audio3.mp3" },
+    { id: 4, titulo: "Sílabas Mágicas", descricao: 'Sílabas Mágicas é uma aventura cheia de diversão e descobertas! Entre em um mundo encantado onde cada palavra conta uma história especial. Cace as sílabas escondidas e complete as palavras mágicas para ajudar os personagens a viverem grandes aventuras! A cada fase vencida, você ganha moedinhas mágicas para comprar skins superdivertidas e deixar seu personagem do jeitinho que quiser! Venha viver essa caçada de palavras e se transformar no mestre das sílabas!', audio: "voz/audio4.mp3" },
+    { id: 5, titulo: "Matemágica", descricao: 'Matemágica é um jogo de perguntas e respostas, onde você resolve desafios de matemática, como continhas e pequenos probleminhas, para avançar pelas fases e conquistar sua posição como melhor mago matemático! A aventura acompanha um aprendiz de mago que precisa usar números para liberar feitiços, abrir caminhos e superar seus colegas. Cada acerto aumenta seus poderes — e cada desafio traz uma nova aprendizagem!', audio: "voz/audio5.mp3" },
+    { id: 6, titulo: "Sabidin", descricao: 'O "Sabidin" é uma plataforma de jogos educativos intuitiva, desenhada para simplificar a criação e gestão de atividades em sala de aula. Focada no professor, a ferramenta permite que você organize suas turmas em "Salas" virtuais. O cadastro de alunos é flexível. Após configurar a sala, você pode criar "Tarefas" que são basicamente quizzes personalizadas, definindo perguntas de múltipla escolha ou verdadeiro/falso.', audio: "voz/audio6.mp3" },
+    { id: 7, titulo: "SavePoint", descricao: 'E aí, amiguinhos! Nós somos da Save Point, uma plataforma educativa que torna o aprendizado divertido e envolvente para crianças de 4 a 10 anos de idade. Através de jogos interativos, vocês vão desenvolver habilidades cognitivas essenciais enquanto se divertem.', audio: "voz/audio7.mp3" },
+    { id: 8, titulo: "Wordventure", descricao: 'Olá, seja bem-vindo ao Wordventure! Neste jogo você terá 5 desafios educativos únicos para incentivar seu aprendizado, jogue todos e aprenda enquanto se diverte!', audio: "voz/audio8.mp3" },
+    { id: 9, titulo: "MathPlay", descricao: 'MathPlay é um jogo para brincar e aprender! Use as formas para montar desenhos e pintar tudo bem colorido! Tem a escola, a feira, o parque e muito mais esperando por você!', audio: "voz/audio9.mp3" },
+    { id: 10, titulo: "Ilha do Saber", descricao: 'Era uma vez uma ilha mágica cheia de números e aventuras. Lá vive o macaco Tico, um amigo muito esperto que adora ensinar matemática de um jeito divertido. Juntos, vocês vão contar, somar, subtrair e aprender a multiplicar e dividir, explorando cada parte da ilha. Cada fase traz novos desafios e descobertas. No final da jornada, quem completar todas as fases se torna o grande mestre da Ilha do Saber.', audio: "voz/audio10.mp3" },
+    { id: 11, titulo: "Cruzadinha Matemática", descricao: 'SOMA AI é um jogo educativo interativo desenvolvido para crianças em fase de alfabetização e aprendizado de matemática básica. O jogo apresenta uma cruzadinha visual onde as "palavras" são, na verdade, operações simples de soma e subtração. O jogador deve completar as equações arrastando e soltando os números corretos, que são apresentados como blocos coloridos, nos espaços vazios do tabuleiro. Para tornar a experiência mais dinâmica e recompensadora, o jogo oferece feedback imediato: um som de "acerto" toca quando o número correto é posicionado, e um som de "erro" (juntamente com a perda de uma "vida") ocorre se a resposta for incorreta. O objetivo é resolver toda a cruzadinha antes que as vidas acabem.', audio: "voz/audio11.mp3" },
+    { id: 12, titulo: "Memóriletra", descricao: 'Memóriletra é um jogo de memória superdivertido feito para crianças! O objetivo é treinar a cabeça, a atenção e aprender coisas novas brincando. Cada fase tem figuras coloridas com animais, números, cores e formas. Você precisa encontrar os pares certos e depois ligar as imagens às palavras — como o nome do animal ou a cor. Quanto mais você joga, mais fases legais aparecem! Você pode ver seu progresso e tentar bater seu próprio recorde. Vamos lá amiguinhos!', audio: "voz/audio15.mp3" },
+    { id: 13, titulo: "Aventura das letras", descricao: 'O VRN Inova é um jogo educacional voltado para crianças em idade escolar, com o objetivo de ensinar e praticar a escrita e a formação de frases de forma divertida e interativa. O jogo conta com uma tela de cadastro inicial, onde o usuário insere seus dados antes de começar a jogar. Durante as fases, o jogador possui cinco tentativas de acerto — caso erre todas, o jogo reinicia desde o início. Ao acertar todos os desafios, o jogador desbloqueia uma fase oculta, e ao final da partida pode visualizar sua pontuação total, incentivando o aprendizado e a progressão contínua.', audio: "voz/audio13.mp3" },
+    { id: 14, titulo: "Just Dreams", descricao: 'Just Dreams é um jogo educativo e divertido criado especialmente para o público infantil. Nele, as crianças podem explorar diferentes profissões como médico, bombeiro, advogado e policial, vivendo aventuras únicas em cada carreira. Escolha seu avatar e comece a brincar! Cada profissão oferece avatares personalizáveis, permitindo que os pequenos jogadores escolham o personagem que mais combina com eles. Com visuais coloridos e interações amigáveis, o jogo estimula a imaginação e o aprendizado de forma leve e envolvente. Ideal para crianças curiosas e criativas Just Dreams incentiva o desenvolvimento de valores como responsabilidade, trabalho em equipe e empatia, enquanto apresenta o universo das profissões de maneira lúdica e acessível.', audio: "voz/audio14.mp3" },
+    { id: 15, titulo: "Aventura 2D", descricao: "Descrição do Jogo 1. Um jogo educativo e divertido.", audio: "voz/audio16.mp3" },
+    { id: 16, titulo: "Em breve...", descricao: "Descrição do Jogo 4. Desenvolvido pelos alunos do grupo 4.", audio: "voz/audio16.mp3" },
+];
+
+function abrirPopup(id) {
+    const jogo = jogos.find(j => j.id === id);
+    if (!jogo) return;
+
+    document.getElementById("popup-titulo").textContent = jogo.titulo;
+    document.getElementById("popup-descricao").textContent = jogo.descricao;
+
+    const audio = document.getElementById("popup-audio");
+    audio.src = jogo.audio;
+    audio.load();
+
+    document.getElementById("popup").style.display = "flex";
+}
+
+function fecharPopup() {
+    const popup = document.getElementById("popup");
+    popup.style.display = "none";
+
+    const audio = document.getElementById("popup-audio");
+    audio.pause();
+}

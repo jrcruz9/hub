@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universidade Cruzeiro do Sul - Projeto Mão-na-Massa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="imagem/ico.jpg">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="left-content">
+                <img src="imagem/logo_mao.png" class="logo" alt="Logo Esquerda">
+                <h1>Projeto Mão na Massa</h1>
+            </div>
+
+            <img src="imagem/cruz_topo.jpg" class="logo-direita" alt="Logo Direita">
+        </div>
+    </header>
+
+    <main>
+        <h2>Coletânia de Jogos dos Alunos da</br>UNIVERSIDADE CRUZEIRO DO SUL</h2>
+        <div class="games-grid">
+            <div class="game-card"><a href="https://letrola.vercel.app/" target="_blank"><img src="imagem/1.gif" alt="Letrola"><h3>Letrola</a></h3><button class="info-btn" onclick="abrirPopup(1)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="https://aqua-games-a8r8.vercel.app" target="_blank"><img src="imagem/2.gif" alt="Mundo Novo"><h3>Mundo Novo</a></h3><button class="info-btn" onclick="abrirPopup(2)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="https://wishy-kappa.vercel.app/" target="_blank"><img src="imagem/3.gif" alt="Magic Run"><h3>Magic Run</a></h3><button class="info-btn" onclick="abrirPopup(3)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="https://silaba-magica.vercel.app/login.html" target="_blank"><img src="imagem/4.gif" alt="Silabas Mágicas"><h3>Silabas Mágicas</a></h3><button class="info-btn" onclick="abrirPopup(4)">🔍 Ver mais</button></div>
+        </div>
+        <div class="games-grid">
+            <div class="game-card"><a href="https://matemagica-y22q.vercel.app/" target="_blank"><img src="imagem/5.gif" alt="Matemágica"><h3>Matemágica</a></h3><button class="info-btn" onclick="abrirPopup(5)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="https://game-escola.vercel.app/" target="_blank"><img src="imagem/6.gif" alt="Sabidin"><h3>Sabidin</a></h3><button class="info-btn" onclick="abrirPopup(6)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="https://savepoint.click/" target="_blank"><img src="imagem/7.gif" alt="SavePoint"><h3>SavePoint</a></h3><button class="info-btn" onclick="abrirPopup(7)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="https://wordventure.vercel.app/" target="_blank"><img src="imagem/8.gif" alt="Wordventure"><h3>Wordventure</a></h3><button class="info-btn" onclick="abrirPopup(8)">🔍 Ver mais</button></div>
+        </div>
+        <div class="games-grid">
+            <div class="game-card"><a href="https://math-play.vercel.app/" target="_blank"><img src="imagem/9.gif" alt="MathPlay"><h3>MathPlay</a></h3><button class="info-btn" onclick="abrirPopup(9)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="https://yanlu0104.github.io/Repositorio-vercel/" target="_blank"><img src="imagem/10.gif" alt="Ilha do saber"><h3>Ilha do saber</a></h3><button class="info-btn" onclick="abrirPopup(10)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="https://somaai.vercel.app/" target="_blank"><img src="imagem/11.gif" alt="Cruzadinha Matemática"><h3>Cruzadinha Matemática</a></h3><button class="info-btn" onclick="abrirPopup(11)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="https://projeto-vercel-9jqc.vercel.app/" target="_blank"><img src="imagem/12.gif" alt="Memóriletra"><h3>Memóriletra</a></h3><button class="info-btn" onclick="abrirPopup(12)">🔍 Ver mais</button></div>
+        </div>
+    </div>
+        <div class="games-grid">
+            <div class="game-card"><a href="https://vrn-inovaeducacional.vercel.app/" target="_blank"><img src="imagem/13.gif" alt="Aventura das Letras"><h3>Aventura das Letras</a></h3><button class="info-btn" onclick="abrirPopup(13)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="" target="_blank"><img src="imagem/14.gif" alt="Just Dreams"><h3>Just Dreams</a></h3><button class="info-btn" onclick="abrirPopup(14)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="" target="_blank"><img src="imagem/15.gif" alt="Aventura D2"><h3>Aventura D2</a></h3><button class="info-btn" onclick="abrirPopup(15)">🔍 Ver mais</button></div>
+            <div class="game-card"><a href="" target="_blank"><img src="imagem/16.gif" alt="Jogo 16"><h3>Em breve...</a></h3><button class="info-btn" onclick="abrirPopup(16)">🔍 Ver mais</button></div>
+        </div>
+</div>
+
+    </main>
+
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <span class="close-btn" onclick="fecharPopup()">&times;</span>
+            <h3 id="popup-titulo"></h3>
+            <p id="popup-descricao"></p>
+            <audio id="popup-audio" controls></audio>
+        </div>
+    </div>
+
+    <footer>
+        <p>Projeto Mão-na-Massa — Universidade Cruzeiro do Sul</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
